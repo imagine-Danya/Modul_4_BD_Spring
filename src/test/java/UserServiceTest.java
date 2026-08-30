@@ -4,6 +4,7 @@ import modul_4_BD_Spring.dto.UserUpdateRequest;
 import modul_4_BD_Spring.entity.User;
 import modul_4_BD_Spring.exception.UserNotFoundException;
 import modul_4_BD_Spring.repository.UserRepository;
+import modul_4_BD_Spring.service.UserService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
